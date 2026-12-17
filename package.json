@@ -1,0 +1,29 @@
+{
+    "name": "@jchptf/minesweeper-contract",
+    "version": "0.1.0",
+    "description": "Wire contract (request/reply shapes and enums) shared by the minesweeper game server and its web client",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "typings": "./dist/index.d.ts",
+    "sideEffects": false,
+    "files": [
+        "dist/**/*.js",
+        "dist/**/*.d.ts",
+        "dist/**/*.d.ts.map",
+        "src"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/jheinnic/minesweeper-contract.git"
+    },
+    "author": "John Heinnickel",
+    "license": "MIT",
+    "scripts": {
+        "build": "rm -rf dist && tsc -p .",
+        "watch": "tsc -p . -w",
+        "prepare": "npm run build"
+    },
+    "devDependencies": {
+        "typescript": "3.1.8"
+    }
+}
