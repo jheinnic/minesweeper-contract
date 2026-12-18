@@ -30,7 +30,16 @@ export interface IGameCreatedDto {
    readonly gameBoardId: string;
 
    /** Positive 32-bit integer; send it back as the first move's turnId. */
-   readonly nextTurnId: number;
+   readonly firstTurnId: number;
+
+   /** Echoes back the collumn count */
+   readonly xSize: number;
+
+   /** Echoes back the row count */
+   readonly ySize: number;
+
+   /** Calculates the safe cell count after subtracting the initial mine count */
+   readonly safeCellsLeft: number;
 }
 
 export interface IGameResumedDto {
